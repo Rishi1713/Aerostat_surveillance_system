@@ -1,0 +1,108 @@
+# ==============================================================================
+# Aerostat Surveillance System - Git Ignore Configuration
+# ==============================================================================
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions / build artifacts
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyQt / Qt temporary files
+*.qrc.py
+*.ui.py
+*.qm
+
+# PyInstaller / Py2exe / cx_Freeze
+*.manifest
+*.spec
+
+# Surveillance Captures & Video Recordings
+Aerostat_Captures/
+recordings/
+snapshots/
+*.mp4
+*.avi
+*.mkv
+*.webm
+AEROSTAT_SNAPSHOT_*.jpg
+AEROSTAT_SNAPSHOT_*.png
+AEROSTAT_REC_*.mp4
+AEROSTAT_REC_*.avi
+
+# User & Local Application Settings
+.aerostat_gcs/
+gcs_settings.json
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# IDE & Editor specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+[Dd]esktop.ini
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
